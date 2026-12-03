@@ -40,6 +40,13 @@ attempting to install on those versions, first enable the copr repository:
 
     # dnf copr enable zaneb/autopage
 
+### On openSUSE
+
+Autopage is [packaged for openSUSE
+Tumbleweed](https://software.opensuse.org/package/python-autopage). To install:
+
+    # zypper install python3-autopage
+
 ### On Ubuntu and Debian
 
 Autopage is [packaged for
